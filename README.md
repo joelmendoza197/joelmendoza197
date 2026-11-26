@@ -1,28 +1,47 @@
 <h1 align="center">Hola, soy Joel Mendoza 👋</h1>
 <p align="center">
-  <b>Full-Stack Developer · React · Laravel</b><br>
-  Automatización QA con Cypress · Docker y CI/CD<br>
-  📍 Valle de Tumbaco, Quito, Ecuador · Disponible para empleo y proyectos freelance
+  <b>Software Engineer · Full-Stack Developer (React · Laravel · Python)</b><br>
+  Soporte técnico de aplicaciones · Automatización QA · Linux y DevOps<br>
+  📍 Quito, Ecuador · Disponible para empleo y proyectos freelance
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/joel-mendoza-524a48327/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:joel777.mendoza@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
   <a href="mailto:joel-777@hotmail.es"><img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Outlook"></a>
+  <a href="mailto:joel777.mendoza@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
 ---
 
 ## 🧑‍💻 Sobre mí
 
-Desarrollo aplicaciones web completas, desde la API hasta la interfaz.
-Trabajo con **React** en el frontend y **Laravel** en el backend, con autenticación por tokens usando **Sanctum**.
-También automatizo pruebas end-to-end y de APIs con **Cypress**, y estoy fortaleciendo mi perfil en **DevOps** (Docker, pipelines CI/CD y Kubernetes).
+Soy **Tecnólogo en Análisis de Sistemas Informáticos** por la **Escuela Politécnica Nacional**.
+Tengo más de 4 años de experiencia en **Sovos Esdinamico S.A.**, en plataformas de facturación electrónica para Chile, Perú, Ecuador y Colombia.
+He trabajado como desarrollador con **Python, PHP y PL/pgSQL**, y como analista de soporte diagnosticando incidentes en producción.
+Hoy construyo aplicaciones web completas con **React** y **Laravel**, automatizo pruebas con **Cypress** y fortalezco mi perfil **DevOps**.
 
 - 🔭 Proyecto principal: **Próspero**, una app de finanzas personales.
-- 🌱 Aprendiendo: Kubernetes, Terraform y herramientas de desarrollo con IA.
-- 💼 Busco: puestos de Full-Stack, QA Automation o DevOps junior/semi-senior, y proyectos freelance.
-- 🗣️ Idiomas: Español (nativo) · Inglés (NIVEL)
+- 🌱 Aprendiendo: Docker, Kubernetes, Terraform y desarrollo asistido con IA (Devin, Cursor).
+- 💼 Busco: puestos de Full-Stack, QA Automation o DevOps, y proyectos freelance.
+- 🗣️ Idiomas: Español (nativo) · Inglés (intermedio)
+
+---
+
+## 💼 Experiencia
+
+**Support Analyst · Sovos Esdinamico S.A.** · Nov 2024 – Sep 2026
+- Resolví incidentes de emisión, procesamiento y validación de documentos electrónicos para clientes de 4 países.
+- Analicé logs, servidores remotos y bases de datos SQL y NoSQL para encontrar la causa de las fallas.
+- Entregué al equipo de desarrollo evidencias y pasos para reproducir cada problema.
+- Gestioné tickets en Jira y Salesforce cumpliendo los tiempos y KPIs establecidos.
+- Dirigí ocasionalmente reuniones de soporte con clientes.
+
+**Software Engineer · Sovos Esdinamico S.A.** · Abr 2022 – Nov 2024
+- Desarrollé y mantuve funcionalidades de facturación electrónica para Chile y Perú con Python, PHP y PL/pgSQL.
+- Corregí bugs reportados por soporte y entregué las soluciones a QA, trabajando con Kanban.
+- Organicé versiones con Git en Azure Repos y coordiné despliegues a los ambientes UAT y producción.
+- Administré servidores Linux, tareas programadas con Cron y la configuración de Nginx.
+- Monitoreé microservicios en Python y mantuve funciones y procedimientos almacenados en PostgreSQL.
 
 ---
 
@@ -58,28 +77,38 @@ App demo en Python dockerizada, con pipeline como código (build, pruebas, anál
 
 ## 🛠️ Tecnologías
 
-**Frontend**
+**Lenguajes y frameworks**
 <p>
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind" alt="Frontend">
+  <img src="https://skillicons.dev/icons?i=python,php,js,react,laravel,tailwind,html,css" alt="Lenguajes y frameworks">
 </p>
 
-**Backend y bases de datos**
+**Bases de datos**
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,mysql" alt="Backend">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="Bases de datos">
 </p>
+También: Oracle · PL/pgSQL
 
-**QA, DevOps y herramientas**
+**Infraestructura, QA y herramientas**
 <p>
-  <img src="https://skillicons.dev/icons?i=cypress,docker,kubernetes,terraform,githubactions,git,linux" alt="DevOps y herramientas">
+  <img src="https://skillicons.dev/icons?i=linux,nginx,git,github,azure,docker,kubernetes,terraform,githubactions,cypress" alt="Infraestructura y herramientas">
 </p>
+También: Cron · Jira · Salesforce · MobaXterm · Devin · Cursor
+
+**Metodologías:** Kanban · Scrum
 
 ---
 
-## 📊 Actividad en GitHub
+## 🎓 Formación y certificaciones
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joelmendoza197&layout=compact&hide_border=true" alt="Lenguajes más usados">
-</p>
+- 🎓 **Tecnólogo en Análisis de Sistemas Informáticos**, Escuela Politécnica Nacional (2022)
+- 🏅 **Devin Foundations Badge**, Devin University (2026)
+- 🐍 **Python avanzado**, LinkedIn Learning (2026)
+- 📊 **Python para data science y big data esencial**, LinkedIn Learning (2026)
+- 🐘 **PostgreSQL avanzado**, LinkedIn Learning (2025)
+- 🐘 **PHP avanzado**, LinkedIn Learning (2025)
+- 🍃 **MongoDB esencial**, LinkedIn Learning (2025)
+- 🔄 **Software Processes and Agile Practices**, University of Alberta (2025)
+- 📦 **Introduction to Software Product Management**, University of Alberta (2020)
 
 ---
 
